@@ -27,7 +27,7 @@ Header minimal `student_name`; kolom opsional: `local_student_id`, `school_npsn`
 ```bash
 pkg update -y && pkg upgrade -y
 pkg install python git -y
-git clone https://github.com/USERNAME/database-tools.git
+git clone https://github.com/CrNazamOfficial/database-tools.git
 cd database-tools
 python -m venv .venv
 source .venv/bin/activate
@@ -40,7 +40,7 @@ python main.py
 ```bash
 sudo apt update
 sudo apt install -y python3 python3-venv python3-pip git
-git clone https://github.com/USERNAME/database-tools.git
+git clone https://github.com/CrNazamOfficial/database-tools.git
 cd database-tools
 python3 -m venv .venv
 source .venv/bin/activate
