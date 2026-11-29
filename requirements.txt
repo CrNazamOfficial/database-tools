@@ -1,0 +1,3 @@
+# Core features use only Python standard library.
+# Optional face comparison: install separately only if needed.
+Pillow>=10.0.0

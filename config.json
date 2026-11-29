@@ -1,0 +1,15 @@
+{
+  "paths": {
+    "database": "data/database.sqlite3",
+    "results": "results",
+    "logs": "logs"
+  },
+  "export": {
+    "include_timestamp": true,
+    "redact_private_fields": true
+  },
+  "privacy": {
+    "store_student_data_locally": true,
+    "never_export_student_records_by_default": true
+  }
+}
